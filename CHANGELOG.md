@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.3.0](https://github.com/governify-next/director/compare/v1.2.0...v1.3.0) (2026-12-17)
+
+
+### Features
+
+* new release ([1930e7b](https://github.com/governify-next/director/commit/1930e7b4fab4495141484db38491f7d4ef0a2014))
+
+
+### Bug Fixes
+
+* ensure fetchServiceToken is awaited before starting the server ([5ca7179](https://github.com/governify-next/director/commit/5ca71791c654ff5b5a5498af5e754957c3923e4c))
+* unify authentication scheme to BearerAuth across API endpoints ([7a78339](https://github.com/governify-next/director/commit/7a78339caa2a2fd00197b6b46647a1c231ca8a8a))
+
 ## [1.2.0](https://github.com/governify-next/director/compare/v1.1.1...v1.2.0) (2026-09-29)
 
 
